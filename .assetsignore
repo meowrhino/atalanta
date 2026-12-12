@@ -4,12 +4,8 @@
 .claude
 .DS_Store
 **/.DS_Store
-node_modules
 worker.mjs
 wrangler.jsonc
-server.js
-package.json
-package-lock.json
 data/atalanta_parser.py
 .wrangler
 .dev.vars
