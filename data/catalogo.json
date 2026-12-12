@@ -668,8 +668,8 @@
       "escrito": false,
       "disponible": false,
       "emoji": "",
-      "link": "https://www.edicionesatalanta.com/catalogo/giacomo-casanova-en-venecia/",
-      "portada": "https://www.edicionesatalanta.com/wp-content/uploads/58-Portada_Casanova_Venecia-324x509.jpg"
+      "link": "https://www.edicionesatalanta.com/catalogo/jin-ping-mei-ii/",
+      "portada": "https://www.edicionesatalanta.com/wp-content/uploads/61-ping-Portada_JPM2_final-324x509.jpg"
     },
     {
       "numero": 62,
@@ -1924,6 +1924,39 @@
       "emoji": "",
       "link": "https://www.edicionesatalanta.com/catalogo/la-psique-en-la-antiguedad/",
       "portada": "https://www.edicionesatalanta.com/wp-content/uploads/Portada-Web-Psique-antiguedad-324x503.jpg"
+    },
+    {
+      "numero": 176,
+      "nombre": "Cántico de la Unidad",
+      "autor": "Eduardo Scala",
+      "coleccion": "ARS BREVIS",
+      "escrito": false,
+      "disponible": false,
+      "emoji": "",
+      "link": "https://www.edicionesatalanta.com/catalogo/cantico-de-la-unidad/",
+      "portada": "https://www.edicionesatalanta.com/wp-content/uploads/Plantilla-portada-web-Cantico-unidad-324x503.jpg"
+    },
+    {
+      "numero": 177,
+      "nombre": "Desde lo alto de una escalera",
+      "autor": "Guillermo Pérez Villalta",
+      "coleccion": "IMAGINATIO VERA",
+      "escrito": false,
+      "disponible": false,
+      "emoji": "",
+      "link": "https://www.edicionesatalanta.com/catalogo/desde-lo-alto-de-una-escalera/",
+      "portada": "https://www.edicionesatalanta.com/wp-content/uploads/Portada-Guillermo-Perez-Villalta-324x503.png"
+    },
+    {
+      "numero": 178,
+      "nombre": "Espiritualidad hermética e imaginación histórica",
+      "autor": "Wouter J. Hanegraaff",
+      "coleccion": "IMAGINATIO VERA",
+      "escrito": false,
+      "disponible": false,
+      "emoji": "",
+      "link": "https://www.edicionesatalanta.com/catalogo/espiritualidad-hermetica-e-imaginacion-historica/",
+      "portada": "https://www.edicionesatalanta.com/wp-content/uploads/9791399218015CubiertaEspiritualidadhermetica-324x503.jpg"
     }
   ]
 }
