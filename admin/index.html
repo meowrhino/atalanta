@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <title>atalanta stock</title>
+    <meta name="robots" content="noindex">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link
       href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Noto+Sans+JP:wght@100..900&display=swap"
@@ -211,6 +212,7 @@
 
     <script>
       let datos = [];
+      let sha = null;
 
       function esc(str) {
         const d = document.createElement("div");
@@ -220,12 +222,15 @@
 
       async function cargarCatalogo() {
         try {
-          const res = await fetch("/catalogo");
+          const res = await fetch("api/catalogo");
+          if (!res.ok) throw new Error(await res.text());
           const json = await res.json();
           datos = json.catalogo;
+          sha = json.sha;
           render();
         } catch (err) {
           console.error("Error cargando el catálogo:", err);
+          alert("No se pudo cargar el catálogo: " + err.message);
         }
       }
 
@@ -298,15 +303,16 @@
       }
 
       document.getElementById("guardar").addEventListener("click", async () => {
-        const res = await fetch("/catalogo", {
+        const res = await fetch("api/catalogo", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ catalogo: datos }),
+          body: JSON.stringify({ catalogo: datos, sha }),
         });
         if (res.ok) {
-          alert("Catálogo guardado correctamente.");
+          sha = (await res.json()).sha;
+          alert("Catálogo guardado. La web se actualiza en un par de minutos.");
         } else {
-          alert("Error al guardar el catálogo.");
+          alert("Error al guardar: " + (await res.text()));
         }
       });
 

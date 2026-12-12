@@ -1,0 +1,12 @@
+{
+  "name": "atalanta",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/admin/api/*"]
+  },
+  "routes": [{ "pattern": "atalanta.meowrhino.com", "custom_domain": true }]
+  // secreto: GH_TOKEN (npx wrangler secret put GH_TOKEN), token de GitHub con permiso de escribir en meowrhino/atalanta
+}
